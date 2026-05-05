@@ -16,11 +16,13 @@ Athena scoring is a rollup from observed behavior to explainable outputs:
 
 ## Factors and visibility
 
-A domain may have up to 101 factors. Factors are categorized by visibility:
+A domain may have on the order of 100 factors (currently **102** in the cryptocurrency domain). Factors are categorized by visibility:
 
-- **PUBLIC**: user-facing, explainable in a Trust Center
-- **INTERNAL**: used in scoring, summarized only
-- **HIDDEN**: anti-gaming / fraud detection (never disclosed)
+- **PUBLIC** — user-facing, explainable in a Trust Center
+- **INTERNAL** — used in scoring, summarized only
+- **HIDDEN** — anti-gaming / fraud detection (never disclosed)
+
+The distribution is roughly 1/3 PUBLIC, 2/3 INTERNAL, with a small number of HIDDEN factors. The exact public/internal split is published; HIDDEN factors are not enumerated.
 
 ## Rollup sketch
 

@@ -5,7 +5,7 @@ Athena evaluates credibility using six **behavioral** pillars.
 These pillars are **domain-agnostic**: domains change evidence; they do not change principles.
 
 1. **Outcome Alignment**
-   - Do the entity's claims align with realized outcomes?
+   - Do the entity’s claims align with realized outcomes?
    - Example evidence (domain-dependent): market outcomes, public records, measurable results.
 
 2. **Calibration**
@@ -16,9 +16,9 @@ These pillars are **domain-agnostic**: domains change evidence; they do not chan
    - Is behavior stable over time (or appropriately updated with clear corrections)?
    - Example evidence: flip-flops, contradictory narratives, deletion patterns.
 
-4. **Specificity**
+4. **Specificity Quality**
    - Are claims precise, falsifiable, and time-bounded (vs vague or unfalsifiable)?
-   - Example evidence: quantified targets, explicit timeframes, conditional structure.
+   - Example evidence: quantified targets, explicit timeframes, conditional structure, presence of hype/FOMO language.
 
 5. **Transparency**
    - Does the entity disclose conflicts, incentives, affiliations, and uncertainties?
